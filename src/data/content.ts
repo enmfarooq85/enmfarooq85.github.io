@@ -24,7 +24,7 @@ export const about: About = {
   name: "Muhammad Farooq",
   degree: "Bachelors in Computer Science",
   instituteName: "",
-  email: "enmuhammadfarooq@gmail.com",
+  email: "enmfarooq@gmail.com",
   p1: "I am a Full Stack Developer with strong experience in building modern web and mobile applications using the MERN stack, React Native, and Next.js. I enjoy developing scalable, efficient, and user-focused solutions across both frontend and backend systems.",
   p2: "Alongside application development, I have a strong passion for Data Structures and Algorithms, competitive programming, and continuously improving my problem solving skills. I am also enthusiastic about building practical projects that combine solid engineering practices with performance oriented thinking. My focus is always on learning, improving, and creating high quality software that delivers real value.",
   // For footer
@@ -96,14 +96,36 @@ export const services: Service[] = [
 
 export const projects: Project[] = [
   {
+    id: 10,
+    title: "PlayBook",
+    description:
+      "PlayBook provides a centralized platform where users can discover sports venues, explore available facilities, and book their preferred locations It supports multiple user roles, each with specific responsibilities and functionalities.",
+    tech: ["React.js", "Node.js", "Express.js", "Cloudinary", "Shadcn", "JsonWebToken"],
+    github: "https://github.com/enmfarooq85/PlayBook-MERN-Full-Stack",
+    liveLink:
+      "https://drive.google.com/file/d/1nq5qr1TbJHHTCCT2LyCZJCY_6Z5stRlU/view?usp=drive_link",
+    year: "2026",
+  },
+  {
+    id: 11,
+    title: "Edge Guard",
+    description:
+      "Edge-Guard is a policy-driven AI routing system designed for edge AI workloads where performance, privacy, and reliability all matter.",
+    tech: ["Python", "Pydantic", "FastAPI", "Streamlit"],
+    github: "https://github.com/enmfarooq85/Edge-Guard",
+    liveLink:
+      "https://edge-guard-hackathon-jcucqznxpcssvcfwtnizds.streamlit.app/",
+    year: "2026",
+  },
+  {
     id: 1,
     title: "AI Dental Copilot",
     description:
       "AI Dental Copilot is a revolutionary mobile application that leverages artificial intelligence to provide preliminary dental health assessments. Our app analyzes dental images and symptoms to offer insights and recommendations, helping users monitor their oral health between dental visits.",
     tech: ["React Native", "Fast API", "Open AI", "Langchain"],
-    github: "https://github.com/muhammadfarooq85/AI-Dental-Copilot",
+    github: "https://github.com/enmfarooq85/AI-Dental-Copilot",
     liveLink:
-      "https://drive.google.com/file/d/1o-tj0gZp2NsyIAIVCIz80V1LdKulUBm0/view",
+      "https://drive.google.com/file/d/1UrlwTNmoPLuixCxsLk7PUbW4u8-ZNbLs/view?usp=drive_link",
     year: "2025",
   },
   {
@@ -122,7 +144,7 @@ export const projects: Project[] = [
     description:
       "It is a homeopathic AI system that helps doctor to manage the patients easily. Doctor have to enter the details of the patient and AI will help to assist the doctor.",
     tech: ["React", "Tailwind CSS", "Node Js", "MongoDB"],
-    github: "https://github.com/muhammadfarooq85/HomeoGenius-AI-Full-Stack",
+    github: "https://github.com/enmfarooq85/HomeoGenius-AI-Full-Stack",
     liveLink: "https://homeogenius-ai.vercel.app/",
     year: "2025",
   },
@@ -132,7 +154,7 @@ export const projects: Project[] = [
     description:
       "This is a text and file sharing web app. I built this app on firebase and react. I used SCSS and tailwind css for styling the components.",
     tech: ["React", "Tailwind CSS", "Firebase", "Firestore"],
-    github: "https://github.com/muhammadfarooq85/Sky-Share-App-Using-React-JS",
+    github: "https://github.com/enmfarooq85/Sky-Share-App-Using-React-JS",
     liveLink: "https://sky-share.vercel.app/",
     year: "2024",
   },
@@ -142,7 +164,7 @@ export const projects: Project[] = [
     description:
       "This is react and firebase chat app. I have used firebase for storing data.",
     tech: ["React", "Tailwind CSS", "Firebase", "Real-Time DB"],
-    github: "https://github.com/muhammadfarooq85/Chat-Wave-App-Using-React-Js",
+    github: "https://github.com/enmfarooq85/Chat-Wave-App-Using-React-Js",
     liveLink: "https://chatt-wave.vercel.app/",
     year: "2024",
   },
@@ -178,7 +200,7 @@ export const projects: Project[] = [
     year: "2025",
   },
   {
-    id: 8,
+    id: 9,
     title: "Tip App",
     description:
       "A precious piece of work on html, css and javascript as the part to uplift my frotend development skills.",
@@ -201,15 +223,15 @@ export const projects: Project[] = [
 export const experiences: Experience[] = [
   {
     id: 3,
-    title: "Full Stack AI Engineer",
+    title: "Full Stack Engineer",
     organization: "Dev Weekends",
     organizationLink: "https://devweekends.com",
     location: "Lahore, Pakistan",
     type: "Remote",
-    year: 2025,
-    duration: "Jun 2026 - Present",
+    year: 2026,
+    duration: "Jun 2026 - August 2026",
     description:
-      "Developed and maintained full-stack features for a SaaS platform.",
+      "Gained hands-on experience with AWS and DevOps, learned cloud computing fundamentals, strengthened my DSA and problem-solving skills, and built an MVP of a full-stack project through practical learning and experimentation.",
     skills: [
       "DevOps",
       "DSA",
@@ -219,7 +241,7 @@ export const experiences: Experience[] = [
       "Problem Solving",
     ],
     startDate: "2026-06-01",
-    endDate: "2026-09-30",
+    endDate: "2026-08-30",
   },
   {
     id: 1,
